@@ -73,11 +73,11 @@ Pytest 92/92 geçti. Chrome masaüstü/mobil kontrolü, oynatma geçişi, eski i
 
 ## Demo
 
-[Yerel demo videosu](docs/demo.mp4) · [Saniye saniye demo senaryosu](docs/demo_script.md). Ödev için herkese açık bağlantıyı video yüklendikten sonra öğrenci buraya eklemelidir.
+[Herkese açık 82 saniyelik demo (MP4)](https://raw.githubusercontent.com/eminhancaglar01/repli-qa/6d634ffc9681f6034b108696805997537c559927/odev/241478053-git-rescue/docs/demo.mp4) · [Demo senaryosu](docs/demo_script.md).
 
 ## AI Ajan Beyanı
 
 - Codex repo sözleşmesini incelemek, şartnameyi taslaklamak ve Python ile JavaScript uygulamasını geliştirmek için kullanıldı.
 - Codex testleri, Eval koşucusunu ve hata analizini hazırladı. Yerel testleri ve tarayıcı smoke kontrolünü çalıştırdı.
 - Codex özgün klip metinlerini, terminal görsellerini ve demo akışını hazırladı. Türkçe sesler Microsoft TTS ile sentezlendi.
-- **Öğrencinin doğruladığı düzeltme** · Bizzat fark edip düzelttiğim ajan hatasını ve nasıl doğruladığımı kendi incelememden sonra bu maddeye ekleyeceğim.
+- **Öğrencinin bulduğu çalıştırma sorunu** · Öğrenci, `python app.py` komutunun 8000 portu doluyken Windows'ta `WinError 10048` ile kapandığını fark edip hata çıktısını paylaştı. Codex varsayılan portu 8765'e taşıdı ve `--port` seçeneğini ekledi. Codex iki başlatma biçiminde de HTTP 200 yanıtını ve `git status` sorusunun doğru klibi seçtiğini doğruladı. Ardından 92 test geçti.

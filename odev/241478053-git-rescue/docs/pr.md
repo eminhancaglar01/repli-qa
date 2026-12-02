@@ -8,4 +8,4 @@ Bu PR, Türkçe Git kurtarma sorularını kısa eğitim videolarına yönlendire
 - Pytest **92/92** geçti. Chrome masaüstü ve mobil doğrulamasında oynatma, eski isteğin iptali, API hata akışı ve 14 medya dosyası geçti.
 - 40 soruluk çevrimdışı Golden Eval'de Top-1 ve kategori **%97,5**, p95 **0,089 ms**, JSON geçerliliği **%100**, geçersiz klip kimliği **%0**. Saldırı ve konu dışı **8/8**, deterministik tekrar **4/4** başarılı.
 - Dersin yerel deterministik değerlendirmesi **100/100**. Özgün klipler ve iki model için diferansiyel Eval altyapısı mevcut. Canlı karşılaştırma için OpenRouter anahtarı gerekiyor. Karşılaştırma mantığı iki mock sağlayıcıyla doğrulandı.
-- Gerçek uygulamadan 82 saniyelik demo kaydı teslim klasöründeki `docs/demo.mp4` dosyasında. Herkese açık video bağlantısı yüklemeden sonra eklenecek.
+- Gerçek uygulamadan 82 saniyelik demo kaydı. [Herkese açık MP4](https://raw.githubusercontent.com/eminhancaglar01/repli-qa/6d634ffc9681f6034b108696805997537c559927/odev/241478053-git-rescue/docs/demo.mp4)
