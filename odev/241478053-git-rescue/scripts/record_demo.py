@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 import imageio_ffmpeg
 from playwright.async_api import async_playwright, expect
 
-from browser_smoke import question, wait_for_video
+from browser_smoke import URL, question, wait_for_video
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMP = ROOT / ".media-tmp"
@@ -111,7 +111,7 @@ async def perform(page, url, output, target):
 
 async def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--url", default="http://127.0.0.1:8000")
+    parser.add_argument("--url", default=URL)
     args = parser.parse_args()
     TEMP.mkdir(exist_ok=True)
     OUTPUT.parent.mkdir(exist_ok=True)

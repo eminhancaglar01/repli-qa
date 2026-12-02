@@ -76,6 +76,13 @@ async def select_clip(request: Request):
 
 
 if __name__ == "__main__":
+    import argparse
+
     import uvicorn
 
-    uvicorn.run(app, host="127.0.0.1", port=8000, access_log=False)
+    parser = argparse.ArgumentParser(description="Git Acil Servisi sunucusu")
+    parser.add_argument("--port", type=int, default=8765, help="Yerel port (varsayılan: 8765)")
+    args = parser.parse_args()
+    if not 1 <= args.port <= 65535:
+        parser.error("--port 1 ile 65535 arasında olmalıdır.")
+    uvicorn.run(app, host="127.0.0.1", port=args.port, access_log=False)

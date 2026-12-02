@@ -6,7 +6,7 @@ from pathlib import Path
 from playwright.async_api import async_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
-URL = "http://127.0.0.1:8000"
+URL = "http://127.0.0.1:8765"
 
 
 async def question(page, text):

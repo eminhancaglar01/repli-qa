@@ -9,7 +9,7 @@ Git'e yeni başlayan öğrenciler, karşılaştıkları sorunu Türkçe yazıp k
 
 ## Kurulum ve çalıştırma
 
-Repoyu klonladıktan sonra kök dizinden Python 3.11 veya üstüyle çalıştırın. Son komuttan sonra tarayıcıda [http://127.0.0.1:8000](http://127.0.0.1:8000) adresini açın.
+Repoyu klonladıktan sonra kök dizinden Python 3.11 veya üstüyle çalıştırın. Son komuttan sonra tarayıcıda [http://127.0.0.1:8765](http://127.0.0.1:8765) adresini açın.
 
 ```bash
 cd odev/241478053-git-rescue
@@ -17,7 +17,7 @@ python -m pip install -r requirements.txt
 python app.py
 ```
 
-Port kullanımda ise `python -m uvicorn app:app --host 127.0.0.1 --port 8765 --no-access-log` komutuyla başlatıp 8765'i açabilirsiniz. Anahtarsız kullanımda belirgin Git sorunları yerel kurallarla yanıtlanır. Yerel katmanın ayırt edemediği sorular güvenli yardım klibini açar.
+Port kullanımda ise `python app.py --port 8766` komutuyla başlatıp [http://127.0.0.1:8766](http://127.0.0.1:8766) adresini açabilirsiniz. Anahtarsız kullanımda belirgin Git sorunları yerel kurallarla yanıtlanır. Yerel katmanın ayırt edemediği sorular güvenli yardım klibini açar.
 
 - Yanlış branch'e commit attım, ne yapmalıyım?
 - Git push rejected hatası alıyorum.
